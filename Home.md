@@ -12,7 +12,9 @@ Restaurants in der Nähe anzeigen
 
 ### API's (nicht fixiert)
 Google Places (https://cloud.google.com/maps-platform/places?hl=de)
+
 OSMDroid (https://github.com/osmdroid/osmdroid)
+
 Overpass API (https://github.com/drolbr/Overpass-API)
 
 ## Gruppenmitglieder
