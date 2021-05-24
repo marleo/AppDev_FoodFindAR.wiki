@@ -7,7 +7,9 @@ FoodFindAR ist eine AR-App, die dir in Echtzeit die Entfernung und die Richtung 
 ## Features
 
 Sieh dir die Richtung zum gewählten Restaurant in der AR-Ansicht an
+
 Restaurantbewertungen sehen
+
 Restaurants in der Nähe anzeigen
 
 ### API's (nicht fixiert)
