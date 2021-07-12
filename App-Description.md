@@ -12,12 +12,12 @@ FoodFindAR is an AR-App, that shows the distance and direction to a nearby resta
 
 - See which restaurants are nearby
 
-### API's (one will be chosen going forward)
-Google Places (https://cloud.google.com/maps-platform/places?hl=de)
+### API's & Libraries
+OverpassAPI (https://github.com/drolbr/Overpass-API) - fetching location data
 
-OSMDroid (https://github.com/osmdroid/osmdroid)
+GSON (https://github.com/google/gson) - parsing JSON Objects
 
-Overpass API (https://github.com/drolbr/Overpass-API)
+Volley (https://github.com/google/volley) - Handling HTTP Requests
 
 ## Groupmembers
 
